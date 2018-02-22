@@ -22,10 +22,13 @@ What to expect
 -    Live coding sessions
 -    Excursions
 
-Participants who want to attend the event at c-base are asked to register on our participant registration site, which we will put up soon, since attendance is limited.
+Participate
+-----------
+
+Since attendance is limited, participants who want to attend the event at c-base are asked to register with our registration system, which we will put up soon and link to from our homepage.
 
 Further Info
----------
+------------
 
 -    Relevant information about the conference can be found on `the conference website <https://lac.linuxaudio.org/2018>`__
 -    The conference team uses `an issue tracker <https://github.com/linuxaudio/conference2018>`__, in case you would like to get involved.
