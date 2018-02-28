@@ -4,7 +4,7 @@ About
 -----
 
 The Linux Audio Conference (LAC) is the international conference about Free/Open-Source Software for music, sound and other media with GNU/Linux as the main platform.
-We're happy to announce the 2018 edition (the sixteenth installment of the conference) - it will take place **June 7th - 10th** at `c-base <https://c-base.org>`__ and other locations, which will be announced in the final schedule.
+We're happy to announce, that the 2018 edition (the sixteenth installment of the conference) will take place **June 7th - 10th** in Berlin at `c-base <https://c-base.org>`__ and other locations, which will be announced in the final schedule.
 
 Target audience
 ---------------
@@ -25,8 +25,7 @@ What to expect
 Participate
 -----------
 
-Since attendance is limited, participants who want to attend the event at c-base are asked to register with our registration system, which we will put up soon and link to from our homepage.
-
+Since attendance is limited (but free), participants who want to attend the event at c-base are asked to register with our registration system, which will soon be made available through the conference website.
 Further Info
 ------------
 
