@@ -1,0 +1,39 @@
+
+**Linux Audio Conference - 07.06.-10.06.2018, @c-base, Berlin**
+
+About
+-----
+
+Die Linux Audio Conference (LAC) ist die internationale Konferenz über Freie/Open-Source Software für Musik, Sound und andere Medien mit GNU/Linux als Hauptplattform.
+Wir freuen uns bekannt zu geben, das die 2018-Edition (Die sechzehnte Installation dieser Konferenz) vom **7.-10. Juni**  in der `c-base <https://c-base.org>`__ und anderen Orten - welche im finalen Konferenzplan gelistet werden - in Berlin stattfinden wird.
+
+Zielgruppe
+----------
+
+Die Linux Audio Conference bringt Musiker, Komponisten, Klangkünstler, Softwareentwickler, Wissenschaftler und Ingenieure, welche Linux als eine offene, stabile und professionelle Plattform für Audio- und Medienwissenschaftliche Arbeiten, sowie Musikproduktionen nutzen, zusammen.
+
+
+Events auf der LAC2018
+----------------------
+
+-    Paper Presentations
+-    Poster Sessions
+-    Workshops
+-    Konzerte
+-    Sound-Installationen
+-    Live Coding Sessions
+-    Exkursionen
+
+Teilnehmen
+----------
+
+Da die Teilnahme limitiert (aber frei) ist, bitten wir Teilnehmer, die am Event an Bord der c-base teilnehmen wollen, sich auf unserem Informationsportal zu registrieren. Dieses wird in Kürze auf der Konferenz-Website angeboten.
+
+Die Deadline für den Call for Papers und andere Einreichungen wurde auf den 15. März verlängert. Genaue Details hierzu gibt es `auf unserer Seite zum CfP <http://lac.linuxaudio.org/2018/pages/cfp/>`__.
+
+Weitere Infos
+-------------
+
+-    Relevante Informationen über die Konferenz gibt es auf `der Konferenz-Website <https://lac.linuxaudio.org/2018>`__
+-    Das Organisationskomittee verwendet `einen Github Issue Tracker <https://github.com/linuxaudio/conference2018>`__ zur Planung, solltest Du mithelfen wollen.
+-    Es gibt ein Archiv `bisheriger Linux Audio Conferences <https://lac.linuxaudio.org>`__
