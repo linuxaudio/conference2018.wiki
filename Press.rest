@@ -27,7 +27,8 @@ Participate
 
 Since attendance is limited (but free), participants who want to attend the event at c-base are asked to register with our registration system, which will soon be made available through the conference website.
 
-The deadline for the call for papers and works has been extended to the 15th of March. If you want to submit a conference entry, please use our `OpenConf instance <http://lac.linuxaudio.org/2018/openconf/openconf.php>`__.
+The deadline for the call for papers and works has been extended to the 15th of March.
+Details can be found `on our page about the CfP <http://lac.linuxaudio.org/2018/pages/cfp/>`__.
 
 Further Info
 ------------
