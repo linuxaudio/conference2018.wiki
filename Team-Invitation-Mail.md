@@ -1,6 +1,6 @@
 Hello dear Linux Audio Conference friends!
 
-We need your support to make this year's LAC fly- right now, we're looking for:
+We need your support to make this year's LAC fly - right now, we're looking for:
 * Session Chairs - https://dudle.inf.tu-dresden.de/LAC18_Session/ 
 * Stage Hands - https://dudle.inf.tu-dresden.de/LAC18_Stage/
 * Camera/Videomixer operators - https://dudle.inf.tu-dresden.de/LAC18_Video/
