@@ -1,6 +1,6 @@
 Dear Linux Audio Conference friends!
 
-We need your support for this year's conference. Currently we are still looking for volunteers to help us with the following:
+We need your support for this year's conference [1]. Currently we are still looking for volunteers to help us with the following:
 * Session Chairs - https://dudle.inf.tu-dresden.de/LAC18_Session/ 
 * Stage Hands - https://dudle.inf.tu-dresden.de/LAC18_Stage/
 * Camera/ Videomixer operators - https://dudle.inf.tu-dresden.de/LAC18_Video/
@@ -9,9 +9,8 @@ If you would like to support us, please provide your mail address and availabili
 
 Your e-mail address will only be used by us to communicate with you through a dedicated mailing list, that will be disposed of after the conference.
 
-The organizational committee would be very thankful, if you could spare some time to help with running the conference.
+The organizational committee would be very thankful, if you could spent some time to help us with running the conference.
 
 Thanks in advance!
 
--- 
-The official LAC2018 homepage: https://lac.linuxaudio.org/2018
+[1] https://lac.linuxaudio.org/2018
